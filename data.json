@@ -1,14 +1,6 @@
 {
   "upcomingEpisodes": [
     {
-      "tvdbId": "331753",
-      "title": "Black Clover",
-      "poster": "https://artworks.thetvdb.com/banners/posters/331753-9.jpg",
-      "seasonNumber": 2,
-      "episodeNumber": 9,
-      "airDate": "2026-11-28"
-    },
-    {
       "tvdbId": "429934",
       "title": "Blue Box",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/429934/posters/67adf8665670f.jpg",
@@ -233,6 +225,14 @@
       "airDate": "2027-01-06"
     },
     {
+      "tvdbId": "293088",
+      "title": "One-Punch Man",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/293088/posters/60a38fe89e639.jpg",
+      "seasonNumber": 3,
+      "episodeNumber": 13,
+      "airDate": "2027-01-09"
+    },
+    {
       "tvdbId": "421737",
       "title": "MASHLE: MAGIC AND MUSCLES",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/421737/posters/643062a127058.jpg",
@@ -249,6 +249,22 @@
       "airDate": "2027-01-10"
     },
     {
+      "tvdbId": "417147",
+      "title": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/417147/posters/64caaa6de04b9.jpg",
+      "seasonNumber": 2,
+      "episodeNumber": 1,
+      "airDate": "2027-01-13"
+    },
+    {
+      "tvdbId": "293088",
+      "title": "One-Punch Man",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/293088/posters/60a38fe89e639.jpg",
+      "seasonNumber": 3,
+      "episodeNumber": 14,
+      "airDate": "2027-01-16"
+    },
+    {
       "tvdbId": "423732",
       "title": "SAKAMOTO DAYS",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/423732/posters/68933a1b483f4.jpg",
@@ -258,7 +274,7 @@
     },
     {
       "tvdbId": "368207",
-      "title": "Invincible",
+      "title": "Invincible (2021)",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/368207/posters/652a5ef981eab.jpg",
       "seasonNumber": 5,
       "episodeNumber": 1,
@@ -459,14 +475,6 @@
       "isNew": false
     },
     {
-      "tvdbId": "417147",
-      "title": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF",
-      "poster": "https://artworks.thetvdb.com/banners/v4/series/417147/posters/64caaa6de04b9.jpg",
-      "seasonNumber": 2,
-      "year": null,
-      "isNew": false
-    },
-    {
       "tvdbId": "339268",
       "title": "Steins;Gate 0",
       "poster": "https://artworks.thetvdb.com/banners/posters/339268-1.jpg",
@@ -565,7 +573,7 @@
     },
     {
       "tvdbId": "368207",
-      "title": "Invincible",
+      "title": "Invincible (2021)",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/368207/posters/652a5ef981eab.jpg",
       "seasonNumber": 5,
       "firstAired": "2027-02-17"
@@ -576,6 +584,13 @@
       "poster": "https://artworks.thetvdb.com/banners/v4/series/423732/posters/68933a1b483f4.jpg",
       "seasonNumber": 2,
       "firstAired": "2027-01-19"
+    },
+    {
+      "tvdbId": "417147",
+      "title": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/417147/posters/64caaa6de04b9.jpg",
+      "seasonNumber": 2,
+      "firstAired": "2027-01-13"
     },
     {
       "tvdbId": "421737",
@@ -879,5 +894,5 @@
       "firstAired": "2012-04-13"
     }
   ],
-  "updatedAt": "2026-12-01T03:38:51.192Z"
+  "updatedAt": "2026-12-02T11:39:51.035Z"
 }
