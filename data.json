@@ -1,22 +1,6 @@
 {
   "upcomingEpisodes": [
     {
-      "tvdbId": "429934",
-      "title": "Blue Box",
-      "poster": "https://artworks.thetvdb.com/banners/v4/series/429934/posters/67adf8665670f.jpg",
-      "seasonNumber": 2,
-      "episodeNumber": 8,
-      "airDate": "2026-11-29"
-    },
-    {
-      "tvdbId": "424019",
-      "title": "Mission: Yozakura Family",
-      "poster": "https://artworks.thetvdb.com/banners/v4/series/424019/posters/66131d582f232.jpg",
-      "seasonNumber": 2,
-      "episodeNumber": 20,
-      "airDate": "2026-11-29"
-    },
-    {
       "tvdbId": "397197",
       "title": "The Detective Is Already Dead",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/397197/posters/67306a341219e.jpg",
@@ -254,7 +238,7 @@
       "poster": "https://artworks.thetvdb.com/banners/v4/series/417147/posters/64caaa6de04b9.jpg",
       "seasonNumber": 2,
       "episodeNumber": 1,
-      "airDate": "2027-01-13"
+      "airDate": "2027-01-14"
     },
     {
       "tvdbId": "293088",
@@ -279,6 +263,102 @@
       "seasonNumber": 5,
       "episodeNumber": 1,
       "airDate": "2027-02-17"
+    },
+    {
+      "tvdbId": "262954",
+      "title": "JoJo's Bizarre Adventure (2012)",
+      "poster": "https://artworks.thetvdb.com/banners/posters/262954-5.jpg",
+      "seasonNumber": 6,
+      "episodeNumber": 13,
+      "airDate": "2027-06-25"
+    },
+    {
+      "tvdbId": "262954",
+      "title": "JoJo's Bizarre Adventure (2012)",
+      "poster": "https://artworks.thetvdb.com/banners/posters/262954-5.jpg",
+      "seasonNumber": 6,
+      "episodeNumber": 14,
+      "airDate": "2027-07-02"
+    },
+    {
+      "tvdbId": "262954",
+      "title": "JoJo's Bizarre Adventure (2012)",
+      "poster": "https://artworks.thetvdb.com/banners/posters/262954-5.jpg",
+      "seasonNumber": 6,
+      "episodeNumber": 15,
+      "airDate": "2027-07-09"
+    },
+    {
+      "tvdbId": "262954",
+      "title": "JoJo's Bizarre Adventure (2012)",
+      "poster": "https://artworks.thetvdb.com/banners/posters/262954-5.jpg",
+      "seasonNumber": 6,
+      "episodeNumber": 16,
+      "airDate": "2027-07-16"
+    },
+    {
+      "tvdbId": "262954",
+      "title": "JoJo's Bizarre Adventure (2012)",
+      "poster": "https://artworks.thetvdb.com/banners/posters/262954-5.jpg",
+      "seasonNumber": 6,
+      "episodeNumber": 17,
+      "airDate": "2027-07-23"
+    },
+    {
+      "tvdbId": "262954",
+      "title": "JoJo's Bizarre Adventure (2012)",
+      "poster": "https://artworks.thetvdb.com/banners/posters/262954-5.jpg",
+      "seasonNumber": 6,
+      "episodeNumber": 18,
+      "airDate": "2027-07-30"
+    },
+    {
+      "tvdbId": "262954",
+      "title": "JoJo's Bizarre Adventure (2012)",
+      "poster": "https://artworks.thetvdb.com/banners/posters/262954-5.jpg",
+      "seasonNumber": 6,
+      "episodeNumber": 19,
+      "airDate": "2027-08-06"
+    },
+    {
+      "tvdbId": "262954",
+      "title": "JoJo's Bizarre Adventure (2012)",
+      "poster": "https://artworks.thetvdb.com/banners/posters/262954-5.jpg",
+      "seasonNumber": 6,
+      "episodeNumber": 20,
+      "airDate": "2027-08-13"
+    },
+    {
+      "tvdbId": "262954",
+      "title": "JoJo's Bizarre Adventure (2012)",
+      "poster": "https://artworks.thetvdb.com/banners/posters/262954-5.jpg",
+      "seasonNumber": 6,
+      "episodeNumber": 21,
+      "airDate": "2027-08-20"
+    },
+    {
+      "tvdbId": "262954",
+      "title": "JoJo's Bizarre Adventure (2012)",
+      "poster": "https://artworks.thetvdb.com/banners/posters/262954-5.jpg",
+      "seasonNumber": 6,
+      "episodeNumber": 22,
+      "airDate": "2027-08-27"
+    },
+    {
+      "tvdbId": "262954",
+      "title": "JoJo's Bizarre Adventure (2012)",
+      "poster": "https://artworks.thetvdb.com/banners/posters/262954-5.jpg",
+      "seasonNumber": 6,
+      "episodeNumber": 23,
+      "airDate": "2027-09-03"
+    },
+    {
+      "tvdbId": "262954",
+      "title": "JoJo's Bizarre Adventure (2012)",
+      "poster": "https://artworks.thetvdb.com/banners/posters/262954-5.jpg",
+      "seasonNumber": 6,
+      "episodeNumber": 24,
+      "airDate": "2027-09-10"
     },
     {
       "tvdbId": "423257",
@@ -590,7 +670,7 @@
       "title": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/417147/posters/64caaa6de04b9.jpg",
       "seasonNumber": 2,
-      "firstAired": "2027-01-13"
+      "firstAired": "2027-01-14"
     },
     {
       "tvdbId": "421737",
@@ -894,5 +974,5 @@
       "firstAired": "2012-04-13"
     }
   ],
-  "updatedAt": "2026-12-02T11:39:51.035Z"
+  "updatedAt": "2026-12-04T21:24:50.268Z"
 }
