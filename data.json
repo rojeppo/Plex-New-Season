@@ -451,6 +451,14 @@
       "isNew": false
     },
     {
+      "tvdbId": "464419",
+      "title": "Lord of Mysteries",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/464419/posters/686615378ffab.jpg",
+      "seasonNumber": 2,
+      "year": null,
+      "isNew": true
+    },
+    {
       "tvdbId": "414057",
       "title": "Lycoris Recoil",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/414057/posters/62d1e82cf0cb2.jpg",
@@ -943,5 +951,5 @@
       "firstAired": "2012-04-13"
     }
   ],
-  "updatedAt": "2026-12-08T02:51:24.405Z"
+  "updatedAt": "2026-12-08T23:58:36.666Z"
 }
