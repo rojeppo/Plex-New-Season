@@ -1,30 +1,6 @@
 {
   "upcomingEpisodes": [
     {
-      "tvdbId": "331753",
-      "title": "Black Clover",
-      "poster": "https://artworks.thetvdb.com/banners/posters/331753-9.jpg",
-      "seasonNumber": 2,
-      "episodeNumber": 10,
-      "airDate": "2026-12-05"
-    },
-    {
-      "tvdbId": "429934",
-      "title": "Blue Box",
-      "poster": "https://artworks.thetvdb.com/banners/v4/series/429934/posters/67adf8665670f.jpg",
-      "seasonNumber": 2,
-      "episodeNumber": 9,
-      "airDate": "2026-12-06"
-    },
-    {
-      "tvdbId": "424019",
-      "title": "Mission: Yozakura Family",
-      "poster": "https://artworks.thetvdb.com/banners/v4/series/424019/posters/66131d582f232.jpg",
-      "seasonNumber": 2,
-      "episodeNumber": 21,
-      "airDate": "2026-12-06"
-    },
-    {
       "tvdbId": "397197",
       "title": "The Detective Is Already Dead",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/397197/posters/67306a341219e.jpg",
@@ -456,7 +432,7 @@
       "poster": "https://artworks.thetvdb.com/banners/v4/series/464419/posters/686615378ffab.jpg",
       "seasonNumber": 2,
       "year": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "tvdbId": "414057",
@@ -951,5 +927,5 @@
       "firstAired": "2012-04-13"
     }
   ],
-  "updatedAt": "2026-12-08T23:58:36.666Z"
+  "updatedAt": "2026-12-10T03:59:52.918Z"
 }
