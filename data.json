@@ -113,14 +113,6 @@
       "airDate": "2026-12-24"
     },
     {
-      "tvdbId": "331753",
-      "title": "Black Clover",
-      "poster": "https://artworks.thetvdb.com/banners/posters/331753-9.jpg",
-      "seasonNumber": 2,
-      "episodeNumber": 13,
-      "airDate": "2026-12-26"
-    },
-    {
       "tvdbId": "429934",
       "title": "Blue Box",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/429934/posters/67adf8665670f.jpg",
@@ -927,5 +919,5 @@
       "firstAired": "2012-04-13"
     }
   ],
-  "updatedAt": "2026-12-11T06:27:27.560Z"
+  "updatedAt": "2026-12-12T06:25:56.763Z"
 }
