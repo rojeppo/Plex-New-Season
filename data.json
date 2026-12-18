@@ -153,6 +153,102 @@
       "airDate": "2027-02-17"
     },
     {
+      "tvdbId": "431162",
+      "title": "The Apothecary Diaries",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/431162/posters/64a3b5325ecc4.jpg",
+      "seasonNumber": 3,
+      "episodeNumber": 13,
+      "airDate": "2027-04-02"
+    },
+    {
+      "tvdbId": "431162",
+      "title": "The Apothecary Diaries",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/431162/posters/64a3b5325ecc4.jpg",
+      "seasonNumber": 3,
+      "episodeNumber": 14,
+      "airDate": "2027-04-09"
+    },
+    {
+      "tvdbId": "431162",
+      "title": "The Apothecary Diaries",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/431162/posters/64a3b5325ecc4.jpg",
+      "seasonNumber": 3,
+      "episodeNumber": 15,
+      "airDate": "2027-04-16"
+    },
+    {
+      "tvdbId": "431162",
+      "title": "The Apothecary Diaries",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/431162/posters/64a3b5325ecc4.jpg",
+      "seasonNumber": 3,
+      "episodeNumber": 16,
+      "airDate": "2027-04-23"
+    },
+    {
+      "tvdbId": "431162",
+      "title": "The Apothecary Diaries",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/431162/posters/64a3b5325ecc4.jpg",
+      "seasonNumber": 3,
+      "episodeNumber": 17,
+      "airDate": "2027-04-30"
+    },
+    {
+      "tvdbId": "431162",
+      "title": "The Apothecary Diaries",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/431162/posters/64a3b5325ecc4.jpg",
+      "seasonNumber": 3,
+      "episodeNumber": 18,
+      "airDate": "2027-05-07"
+    },
+    {
+      "tvdbId": "431162",
+      "title": "The Apothecary Diaries",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/431162/posters/64a3b5325ecc4.jpg",
+      "seasonNumber": 3,
+      "episodeNumber": 19,
+      "airDate": "2027-05-14"
+    },
+    {
+      "tvdbId": "431162",
+      "title": "The Apothecary Diaries",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/431162/posters/64a3b5325ecc4.jpg",
+      "seasonNumber": 3,
+      "episodeNumber": 20,
+      "airDate": "2027-05-21"
+    },
+    {
+      "tvdbId": "431162",
+      "title": "The Apothecary Diaries",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/431162/posters/64a3b5325ecc4.jpg",
+      "seasonNumber": 3,
+      "episodeNumber": 21,
+      "airDate": "2027-05-28"
+    },
+    {
+      "tvdbId": "431162",
+      "title": "The Apothecary Diaries",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/431162/posters/64a3b5325ecc4.jpg",
+      "seasonNumber": 3,
+      "episodeNumber": 22,
+      "airDate": "2027-06-04"
+    },
+    {
+      "tvdbId": "431162",
+      "title": "The Apothecary Diaries",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/431162/posters/64a3b5325ecc4.jpg",
+      "seasonNumber": 3,
+      "episodeNumber": 23,
+      "airDate": "2027-06-11"
+    },
+    {
+      "tvdbId": "431162",
+      "title": "The Apothecary Diaries",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/431162/posters/64a3b5325ecc4.jpg",
+      "seasonNumber": 3,
+      "episodeNumber": 24,
+      "airDate": "2027-06-18"
+    },
+    {
       "tvdbId": "262954",
       "title": "JoJo's Bizarre Adventure (2012)",
       "poster": "https://artworks.thetvdb.com/banners/posters/262954-5.jpg",
@@ -864,5 +960,5 @@
       "firstAired": "2012-04-13"
     }
   ],
-  "updatedAt": "2026-12-17T18:14:46.200Z"
+  "updatedAt": "2026-12-18T18:00:45.619Z"
 }
