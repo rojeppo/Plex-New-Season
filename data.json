@@ -65,6 +65,14 @@
       "airDate": "2026-12-24"
     },
     {
+      "tvdbId": "331753",
+      "title": "Black Clover",
+      "poster": "https://artworks.thetvdb.com/banners/posters/331753-9.jpg",
+      "seasonNumber": 2,
+      "episodeNumber": 13,
+      "airDate": "2026-12-26"
+    },
+    {
       "tvdbId": "429934",
       "title": "Blue Box",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/429934/posters/67adf8665670f.jpg",
@@ -167,6 +175,14 @@
       "seasonNumber": 3,
       "episodeNumber": 14,
       "airDate": "2027-04-09"
+    },
+    {
+      "tvdbId": "368316",
+      "title": "The Legend of Vox Machina",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/368316/posters/6473860e521cf.jpg",
+      "seasonNumber": 5,
+      "episodeNumber": 1,
+      "airDate": "2027-04-14"
     },
     {
       "tvdbId": "431162",
@@ -571,14 +587,6 @@
       "isNew": false
     },
     {
-      "tvdbId": "368316",
-      "title": "The Legend of Vox Machina",
-      "poster": "https://artworks.thetvdb.com/banners/v4/series/368316/posters/6473860e521cf.jpg",
-      "seasonNumber": 5,
-      "year": null,
-      "isNew": false
-    },
-    {
       "tvdbId": "355966",
       "title": "The Quintessential Quintuplets",
       "poster": "https://artworks.thetvdb.com/banners/posters/5c36da6d195bb.jpg",
@@ -650,6 +658,13 @@
       "poster": "https://artworks.thetvdb.com/banners/v4/series/423257/posters/646f60a7ccc26.jpg",
       "seasonNumber": 2,
       "firstAired": "2027-10-01"
+    },
+    {
+      "tvdbId": "368316",
+      "title": "The Legend of Vox Machina",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/368316/posters/6473860e521cf.jpg",
+      "seasonNumber": 5,
+      "firstAired": "2027-04-14"
     },
     {
       "tvdbId": "368207",
@@ -960,5 +975,5 @@
       "firstAired": "2012-04-13"
     }
   ],
-  "updatedAt": "2026-12-18T18:00:45.619Z"
+  "updatedAt": "2026-12-19T17:30:07.597Z"
 }
