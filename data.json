@@ -1,14 +1,6 @@
 {
   "upcomingEpisodes": [
     {
-      "tvdbId": "431162",
-      "title": "The Apothecary Diaries",
-      "poster": "https://artworks.thetvdb.com/banners/v4/series/431162/posters/64a3b5325ecc4.jpg",
-      "seasonNumber": 3,
-      "episodeNumber": 12,
-      "airDate": "2026-12-18"
-    },
-    {
       "tvdbId": "331753",
       "title": "Black Clover",
       "poster": "https://artworks.thetvdb.com/banners/posters/331753-9.jpg",
@@ -46,7 +38,7 @@
       "poster": "https://artworks.thetvdb.com/banners/v4/series/459627/posters/6a49f1d0af6f1.jpg",
       "seasonNumber": 2,
       "episodeNumber": 13,
-      "airDate": "2026-12-25"
+      "airDate": "2026-12-24"
     },
     {
       "tvdbId": "331753",
@@ -959,5 +951,5 @@
       "firstAired": "2012-04-13"
     }
   ],
-  "updatedAt": "2026-12-21T21:32:04.368Z"
+  "updatedAt": "2026-12-22T19:50:53.796Z"
 }
