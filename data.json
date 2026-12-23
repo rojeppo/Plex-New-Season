@@ -1,14 +1,6 @@
 {
   "upcomingEpisodes": [
     {
-      "tvdbId": "331753",
-      "title": "Black Clover",
-      "poster": "https://artworks.thetvdb.com/banners/posters/331753-9.jpg",
-      "seasonNumber": 2,
-      "episodeNumber": 12,
-      "airDate": "2026-12-19"
-    },
-    {
       "tvdbId": "429934",
       "title": "Blue Box",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/429934/posters/67adf8665670f.jpg",
@@ -129,6 +121,14 @@
       "airDate": "2027-01-19"
     },
     {
+      "tvdbId": "423732",
+      "title": "SAKAMOTO DAYS",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/423732/posters/68933a1b483f4.jpg",
+      "seasonNumber": 2,
+      "episodeNumber": 2,
+      "airDate": "2027-01-26"
+    },
+    {
       "tvdbId": "368207",
       "title": "INVINCIBLE (2021)",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/368207/posters/652a5ef981eab.jpg",
@@ -161,12 +161,52 @@
       "airDate": "2027-04-14"
     },
     {
+      "tvdbId": "368316",
+      "title": "The Legend of Vox Machina",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/368316/posters/6473860e521cf.jpg",
+      "seasonNumber": 5,
+      "episodeNumber": 2,
+      "airDate": "2027-04-14"
+    },
+    {
+      "tvdbId": "368316",
+      "title": "The Legend of Vox Machina",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/368316/posters/6473860e521cf.jpg",
+      "seasonNumber": 5,
+      "episodeNumber": 3,
+      "airDate": "2027-04-14"
+    },
+    {
       "tvdbId": "431162",
       "title": "The Apothecary Diaries",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/431162/posters/64a3b5325ecc4.jpg",
       "seasonNumber": 3,
       "episodeNumber": 15,
       "airDate": "2027-04-16"
+    },
+    {
+      "tvdbId": "368316",
+      "title": "The Legend of Vox Machina",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/368316/posters/6473860e521cf.jpg",
+      "seasonNumber": 5,
+      "episodeNumber": 4,
+      "airDate": "2027-04-21"
+    },
+    {
+      "tvdbId": "368316",
+      "title": "The Legend of Vox Machina",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/368316/posters/6473860e521cf.jpg",
+      "seasonNumber": 5,
+      "episodeNumber": 5,
+      "airDate": "2027-04-21"
+    },
+    {
+      "tvdbId": "368316",
+      "title": "The Legend of Vox Machina",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/368316/posters/6473860e521cf.jpg",
+      "seasonNumber": 5,
+      "episodeNumber": 6,
+      "airDate": "2027-04-21"
     },
     {
       "tvdbId": "431162",
@@ -177,12 +217,60 @@
       "airDate": "2027-04-23"
     },
     {
+      "tvdbId": "368316",
+      "title": "The Legend of Vox Machina",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/368316/posters/6473860e521cf.jpg",
+      "seasonNumber": 5,
+      "episodeNumber": 7,
+      "airDate": "2027-04-28"
+    },
+    {
+      "tvdbId": "368316",
+      "title": "The Legend of Vox Machina",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/368316/posters/6473860e521cf.jpg",
+      "seasonNumber": 5,
+      "episodeNumber": 8,
+      "airDate": "2027-04-28"
+    },
+    {
+      "tvdbId": "368316",
+      "title": "The Legend of Vox Machina",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/368316/posters/6473860e521cf.jpg",
+      "seasonNumber": 5,
+      "episodeNumber": 9,
+      "airDate": "2027-04-28"
+    },
+    {
       "tvdbId": "431162",
       "title": "The Apothecary Diaries",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/431162/posters/64a3b5325ecc4.jpg",
       "seasonNumber": 3,
       "episodeNumber": 17,
       "airDate": "2027-04-30"
+    },
+    {
+      "tvdbId": "368316",
+      "title": "The Legend of Vox Machina",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/368316/posters/6473860e521cf.jpg",
+      "seasonNumber": 5,
+      "episodeNumber": 10,
+      "airDate": "2027-05-05"
+    },
+    {
+      "tvdbId": "368316",
+      "title": "The Legend of Vox Machina",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/368316/posters/6473860e521cf.jpg",
+      "seasonNumber": 5,
+      "episodeNumber": 11,
+      "airDate": "2027-05-05"
+    },
+    {
+      "tvdbId": "368316",
+      "title": "The Legend of Vox Machina",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/368316/posters/6473860e521cf.jpg",
+      "seasonNumber": 5,
+      "episodeNumber": 12,
+      "airDate": "2027-05-05"
     },
     {
       "tvdbId": "431162",
@@ -951,5 +1039,5 @@
       "firstAired": "2012-04-13"
     }
   ],
-  "updatedAt": "2026-12-22T19:50:53.796Z"
+  "updatedAt": "2026-12-23T19:30:01.735Z"
 }
