@@ -552,7 +552,7 @@
       "poster": "https://artworks.thetvdb.com/banners/v4/series/429934/posters/67adf8665670f.jpg",
       "seasonNumber": 3,
       "year": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "tvdbId": "408629",
@@ -632,7 +632,7 @@
       "poster": "https://artworks.thetvdb.com/banners/posters/289882-1.jpg",
       "seasonNumber": 6,
       "year": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "tvdbId": "377543",
@@ -1142,5 +1142,5 @@
       "firstAired": "2012-04-13"
     }
   ],
-  "updatedAt": "2026-12-27T18:23:55.024Z"
+  "updatedAt": "2026-12-28T23:14:08.047Z"
 }
