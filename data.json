@@ -1,14 +1,6 @@
 {
   "upcomingEpisodes": [
     {
-      "tvdbId": "459627",
-      "title": "The Ramparts of Ice",
-      "poster": "https://artworks.thetvdb.com/banners/v4/series/459627/posters/6a49f1d0af6f1.jpg",
-      "seasonNumber": 2,
-      "episodeNumber": 13,
-      "airDate": "2026-12-25"
-    },
-    {
       "tvdbId": "331753",
       "title": "Black Clover",
       "poster": "https://artworks.thetvdb.com/banners/posters/331753-9.jpg",
@@ -1142,5 +1134,5 @@
       "firstAired": "2012-04-13"
     }
   ],
-  "updatedAt": "2026-12-28T23:14:08.047Z"
+  "updatedAt": "2026-12-29T20:41:04.673Z"
 }
