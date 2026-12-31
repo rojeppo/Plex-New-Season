@@ -1,28 +1,20 @@
 {
   "upcomingEpisodes": [
     {
-      "tvdbId": "429934",
-      "title": "Blue Box",
-      "poster": "https://artworks.thetvdb.com/banners/v4/series/429934/posters/67adf8665670f.jpg",
-      "seasonNumber": 2,
-      "episodeNumber": 12,
-      "airDate": "2026-12-27"
-    },
-    {
-      "tvdbId": "424019",
-      "title": "Mission: Yozakura Family",
-      "poster": "https://artworks.thetvdb.com/banners/v4/series/424019/posters/66131d582f232.jpg",
-      "seasonNumber": 2,
-      "episodeNumber": 24,
-      "airDate": "2026-12-27"
-    },
-    {
       "tvdbId": "397197",
       "title": "The Detective Is Already Dead",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/397197/posters/67306a341219e.jpg",
       "seasonNumber": 2,
       "episodeNumber": 13,
       "airDate": "2026-12-30"
+    },
+    {
+      "tvdbId": "433637",
+      "title": "Harry Potter",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/433637/posters/6ae35ebfc7ce8.jpg",
+      "seasonNumber": 1,
+      "episodeNumber": 3,
+      "airDate": "2027-01-03"
     },
     {
       "tvdbId": "449988",
@@ -39,6 +31,14 @@
       "seasonNumber": 3,
       "episodeNumber": 13,
       "airDate": "2027-01-09"
+    },
+    {
+      "tvdbId": "433637",
+      "title": "Harry Potter",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/433637/posters/6ae35ebfc7ce8.jpg",
+      "seasonNumber": 1,
+      "episodeNumber": 4,
+      "airDate": "2027-01-10"
     },
     {
       "tvdbId": "421737",
@@ -89,6 +89,14 @@
       "airDate": "2027-01-16"
     },
     {
+      "tvdbId": "433637",
+      "title": "Harry Potter",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/433637/posters/6ae35ebfc7ce8.jpg",
+      "seasonNumber": 1,
+      "episodeNumber": 5,
+      "airDate": "2027-01-17"
+    },
+    {
       "tvdbId": "423732",
       "title": "SAKAMOTO DAYS",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/423732/posters/68933a1b483f4.jpg",
@@ -103,6 +111,14 @@
       "seasonNumber": 2,
       "episodeNumber": 3,
       "airDate": "2027-01-23"
+    },
+    {
+      "tvdbId": "433637",
+      "title": "Harry Potter",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/433637/posters/6ae35ebfc7ce8.jpg",
+      "seasonNumber": 1,
+      "episodeNumber": 6,
+      "airDate": "2027-01-24"
     },
     {
       "tvdbId": "423732",
@@ -121,12 +137,28 @@
       "airDate": "2027-01-30"
     },
     {
+      "tvdbId": "433637",
+      "title": "Harry Potter",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/433637/posters/6ae35ebfc7ce8.jpg",
+      "seasonNumber": 1,
+      "episodeNumber": 7,
+      "airDate": "2027-01-31"
+    },
+    {
       "tvdbId": "464419",
       "title": "Lord of Mysteries",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/464419/posters/686615378ffab.jpg",
       "seasonNumber": 2,
       "episodeNumber": 5,
       "airDate": "2027-02-06"
+    },
+    {
+      "tvdbId": "433637",
+      "title": "Harry Potter",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/433637/posters/6ae35ebfc7ce8.jpg",
+      "seasonNumber": 1,
+      "episodeNumber": 8,
+      "airDate": "2027-02-07"
     },
     {
       "tvdbId": "464419",
@@ -1126,5 +1158,5 @@
       "firstAired": "2012-04-13"
     }
   ],
-  "updatedAt": "2026-12-30T20:07:02.005Z"
+  "updatedAt": "2026-12-31T20:27:50.631Z"
 }
