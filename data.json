@@ -803,6 +803,22 @@
       "isNew": false
     },
     {
+      "tvdbId": "445829",
+      "title": "Wistoria: Wand and Sword",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/445829/posters/693a275d0bb65.jpg",
+      "seasonNumber": 3,
+      "year": null,
+      "isNew": true
+    },
+    {
+      "tvdbId": "418666",
+      "title": "Witch Hat Atelier",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/418666/posters/69d3a35077bb5.jpg",
+      "seasonNumber": 2,
+      "year": null,
+      "isNew": true
+    },
+    {
       "tvdbId": "453127",
       "title": "WITCH WATCH",
       "poster": "https://artworks.thetvdb.com/banners/v4/series/453127/posters/67f3abe142784.jpg",
@@ -1158,5 +1174,5 @@
       "firstAired": "2012-04-13"
     }
   ],
-  "updatedAt": "2026-12-31T20:27:50.631Z"
+  "updatedAt": "2027-01-01T20:42:56.972Z"
 }
